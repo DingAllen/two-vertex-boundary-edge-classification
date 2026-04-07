@@ -1,0 +1,5 @@
+class,t2,t3,t4,t5,total
+no_exterior_terminals,6,0,0,0,6
+complete_terminal_graph,0,42,180,620,842
+all_zero_exterior_and_missing_internal_edge,0,0,36,740,776
+five_terminal_exceptional_layer,0,0,0,360,360

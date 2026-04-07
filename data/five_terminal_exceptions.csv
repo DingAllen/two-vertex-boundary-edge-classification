@@ -1,0 +1,3 @@
+configuration,description,weighted_obstructions
+I,"y,z in C; xy,xz present; yz absent",120
+II,"one of y,z in C, the other in I; induced path with middle vertex in C",240
